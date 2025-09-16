@@ -1,0 +1,255 @@
+@font-face {
+  font-family: 'Outfit';
+  src: url('assets/fonts/outfit/Outfit-VariableFont_wght.ttf');
+}
+@font-face {
+  font-family: 'Young Serif';
+  src: url('assets/fonts/young-serif/YoungSerif-Regular.ttf');
+}
+
+:root {
+  --White: hsl(0, 0%, 100%);
+  --stone-100: hsl(30, 54%, 90%);
+  --stone-150: hsl(30, 18%, 87%);
+  --stone-600: hsl(30, 10%, 34%);
+  --stone-900: hsl(24, 5%, 18%);
+  --brown-800: hsl(14, 45%, 36%);
+  --rose-800: hsl(332, 51%, 32%);
+  --rose-50: hsl(330, 100%, 98%);
+
+  --ff-title: 'Young Serif', serif;
+  --ff-base: 'Outfit', sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+h1,
+h2 {
+  color: var(--brown-800);
+  font-family: var(--ff-title);
+  margin-bottom: 0.625rem;
+}
+
+p {
+  font-size: 0.875rem;
+  margin-bottom: 1rem;
+}
+
+ul {
+  margin: 0;
+  padding: 0;
+}
+
+section {
+  margin: 1.875rem 0;
+}
+
+hr {
+  border: none;
+  height: 1px;
+  background-color: hsla(0, 0%, 58%, 0.529);
+}
+
+body {
+  color: var(--stone-900);
+  background-color: var(--stone-100);
+  font-family: var(--ff-base);
+  font-size: 1rem;
+  line-height: 1.5;
+  overflow-x: hidden;
+}
+
+.recipe__card {
+  border-radius: 1rem;
+  margin: 3rem auto;
+  max-width: 46.875rem;
+  padding: 1.875rem;
+}
+
+.header__card {
+  background-color: var(--White);
+  border-radius: 1rem 1rem 0 0;
+  padding: 2.5rem 2.5rem 0 2.5rem;
+}
+
+.header__image {
+  border-radius: 1rem;
+}
+
+.recipe__content {
+  background-color: var(--White);
+  border-radius: 0 0 1rem 1rem;
+  padding: 1rem 2.5rem 2rem;
+}
+
+.header__content {
+  margin-top: 0;
+}
+
+.header__heading {
+  color: var(--stone-900);
+  font-size: 2.6rem;
+  font-weight: 700;
+}
+
+.header__subs {
+  color: var(--stone-600);
+  font-size: 0.9375rem;
+}
+
+/* ==================== Preparation Section ======================*/
+.prep {
+  background-color: var(--rose-50);
+  border-radius: 1rem;
+  padding: 1.25rem;
+}
+
+.prep__heading {
+  color: var(--rose-800);
+  font-size: 1.3rem;
+}
+
+.prep__list {
+  padding-inline-start: 1.25rem;
+  list-style-type: square;
+}
+
+.prep__item::marker {
+  color: var(--rose-800);
+  font-weight: 700;
+  font-size: 0.75rem;
+}
+
+.prep__item {
+  padding-left: 1.25rem;
+}
+
+.prep__para {
+  color: var(--brown-800);
+  font-size: 0.9375rem;
+}
+
+.prep__strong {
+  font-weight: 700;
+}
+
+/* ==================== Ingredients Section ======================*/
+.ingredients__list {
+  padding-inline-start: 1.25rem;
+  list-style-type: square;
+}
+
+.ingredients__item::marker {
+  color: var(--rose-800);
+  font-weight: 700;
+  font-size: 0.75rem;
+}
+
+.ingredients__item {
+  padding-left: 20px;
+}
+
+.ingredients__para {
+  color: var(--stone-600);
+  font-size: 0.9375rem;
+}
+
+.ingredients__strong {
+  font-weight: 700;
+}
+
+/* ==================== Instructition Section ======================*/
+.instruction__list {
+  font-size: 0.875rem;
+  padding-inline-start: 1.875rem;
+}
+
+.instruction__item::marker {
+  color: var(--brown-800);
+  font-weight: 700;
+}
+
+.instruction__item {
+  padding-left: 0.75rem;
+}
+
+.instruction__para {
+  color: var(--stone-600);
+  font-size: 0.9375rem;
+  margin-bottom: 0.75rem;
+}
+
+.instruction__strong {
+  font-weight: 700;
+}
+
+/*======================= Nutrition Section ===================*/
+
+.nutrition__info {
+  color: var(--stone-600);
+  display: flex;
+  align-items: center;
+  border-block-end: 0.0625rem solid hsla(0, 0%, 58%, 0.529);
+  padding: 0.9375rem 2.5rem;
+  font-size: 1rem;
+  line-height: 1;
+}
+
+.nutrition__subs {
+  color: var(--stone-600);
+  font-size: 0.9375rem;
+}
+
+.nutrition__name {
+  flex: 1;
+  margin: 0;
+}
+.nutrition__number {
+  flex: 1;
+  margin: 0;
+}
+
+.nutrition__number {
+  font-weight: 700;
+  color: var(--brown-800);
+  letter-spacing: -1;
+}
+
+.nutrition__info:last-child {
+  border-block-end: none;
+}
+
+/*======================= Responsive section =======================*/
+
+@media (max-width: 30.0625rem) {
+  .recipe__card {
+    margin: 0;
+    padding: 0;
+  }
+
+  .header {
+    border-radius: 0;
+    padding: 0;
+  }
+
+  .header__image {
+    border-radius: 0;
+  }
+
+  .header__heading {
+    line-height: 1;
+  }
+
+  .recipe__content {
+    border-radius: 0;
+  }
+}
